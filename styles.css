@@ -256,9 +256,102 @@ footer .proto {
   opacity: 0.75;
 }
 
+/* ---------- Stats strip ---------- */
+.stats {
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 48px;
+}
+
+.stat {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px 22px;
+  max-width: 250px;
+  text-align: left;
+}
+
+.stat strong {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--red);
+  letter-spacing: -0.02em;
+}
+
+.stat span {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  line-height: 1.45;
+}
+
+/* ---------- News source links ---------- */
+.card .src {
+  display: inline-block;
+  margin-top: 14px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--red);
+  text-decoration: none;
+}
+
+.card .src:hover { text-decoration: underline; }
+
+/* ---------- Tool filters ---------- */
+.filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.filter-btn {
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: 1.5px solid var(--line);
+  background: var(--card);
+  color: var(--ink-soft);
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s, background 0.15s;
+}
+
+.filter-btn:hover { border-color: var(--red); color: var(--red); }
+
+.filter-btn.active {
+  background: var(--red);
+  border-color: var(--red);
+  color: #fff;
+}
+
+/* ---------- Tool cards ---------- */
+.tool h3 a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.tool h3 a:hover { color: var(--red); }
+
+/* ---------- Footer link ---------- */
+footer a {
+  color: var(--ink-soft);
+  text-decoration: underline;
+}
+
+footer a:hover { color: var(--red); }
+
 /* ---------- Mobile ---------- */
 @media (max-width: 640px) {
   .nav-links a { margin-left: 14px; font-size: 0.88rem; }
   .hero { padding: 80px 20px 64px; }
   .section { padding: 56px 20px; }
+  .stats { gap: 12px; }
+  .stat { max-width: 100%; flex: 1 1 100%; }
 }
