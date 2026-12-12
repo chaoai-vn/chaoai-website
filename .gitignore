@@ -1,0 +1,10 @@
+# wrangler local state (cache/tmp — not source)
+.wrangler/
+
+# deps & build artifacts (static site — none expected, but safe)
+node_modules/
+dist/
+
+# OS / editor noise
+.DS_Store
+*.log
